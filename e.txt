@@ -1,0 +1,9 @@
+Rno: 101
+Name: A
+Age : 18
+Rno: 102
+Name: B
+Age : 19
+Rno: 103
+Name: C
+Age : 20

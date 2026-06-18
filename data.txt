@@ -1,0 +1,3 @@
+Eid: 101
+Name: A
+Salary: 10000
