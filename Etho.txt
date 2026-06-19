@@ -1,0 +1,40 @@
+Id: 101
+Employee: E1
+Avail: No
+
+Id: 102
+Employee: E2
+Avail: Yes
+
+Id: 103
+Employee: E3
+Avail: No
+
+Id: 104
+Employee: E4
+Avail: Yes
+
+Id: 105
+Employee: E5
+Avail: No
+
+Id: 106
+Employee: E6
+Avail: Yes
+
+Id: 107
+Employee: E7
+Avail: No
+
+Id: 108
+Employee: E8
+Avail: Yes
+
+Id: 109
+Employee: E9
+Avail: No
+
+Id: 110
+Employee: E10
+Avail: Yes
+

@@ -1,0 +1,40 @@
+Sid: 101
+Student: S1
+Avail: 83
+
+Sid: 102
+Student: S2
+Marks: 85
+
+Sid: 103
+Student: S3
+Avail: 83
+
+Sid: 104
+Student: S4
+Marks: 85
+
+Sid: 105
+Student: S5
+Avail: 83
+
+Sid: 106
+Student: S6
+Marks: 85
+
+Sid: 107
+Student: S7
+Avail: 83
+
+Sid: 108
+Student: S8
+Marks: 85
+
+Sid: 109
+Student: S9
+Avail: 83
+
+Sid: 110
+Student: S10
+Marks: 85
+
